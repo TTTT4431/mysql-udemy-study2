@@ -1,0 +1,8 @@
+SHOW DATABASES;
+
+USE my_db;
+
+SHOW TABLES;
+
+#TRUNCATE
+TRUNCATE people;
